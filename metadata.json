@@ -1,0 +1,5 @@
+{
+  "name": "Seedream 5.0 Lite",
+  "description": "Advanced AI platform with Gemini-powered chat, multi-style image generation, and video creation capabilities.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
